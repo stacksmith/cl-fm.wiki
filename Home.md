@@ -1,14 +1,11 @@
 Welcome to the cl-fm wiki!
 
-I am on a break, and will resume development on 20-Sept-2016...
+As of 22 Sept 2016,
 
-If anyone is actually cloning this, please note:
-- the directory is hardwired in cl-fm.lisp,
-- ~~it will crash upon encountering a file with permission issues~~
-- Caret goes up to parent directory
-- Double-click tries to open the file with vlc
-- C-x C-f is hardwired to something
-- Drag and drop is broken
-- no files are affected... I think
+Highly experimental code.  Should not really be published.
 
-This is test code...
+Works:
+-Directory navigation by double-clicking directories;
+-Also, left arrow goes up to parent - as well as ^.
+-Drag and drop are close, just reporting for now.
+
